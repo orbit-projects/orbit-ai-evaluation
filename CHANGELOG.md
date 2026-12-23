@@ -12,3 +12,5 @@ All notable changes to `orbit-ai-evaluation` are documented here.
 
 - Use the upstream Orbit AI repository in CI and allow pip-audit to skip editable workspace
   dependencies.
+- Upgrade setuptools before the Python 3.11 dependency audit to avoid the runner's vulnerable
+  preinstalled version.
