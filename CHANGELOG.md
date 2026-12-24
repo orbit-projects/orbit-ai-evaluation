@@ -6,6 +6,9 @@ All notable changes to `orbit-ai-evaluation` are documented here.
 
 ### Added
 
+- Added pre-alpha evaluation development and release guidance, including dataset privacy and
+  reproducibility boundaries.
+- Clarified workspace installation and current PyPI status.
 - Established the initial repository boundary and development policy.
 
 ### Changed
