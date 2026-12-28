@@ -1,18 +1,18 @@
 # Orbit AI Evaluation
 
-Evaluation and testing utilities for AI models and applications.
+Experimental repository for future AI evaluation utilities.
 
 ## Scope
 
-Provide deterministic evaluation interfaces, dataset and fixture formats, scoring contracts, regression workflows, and benchmarking without making live provider calls part of default tests.
+No evaluation functionality is implemented or supported yet. The source package currently exports only its version string; it does not provide evaluators, datasets, scoring, regression workflows, or benchmarks.
 
 ## Architecture
 
-See [the architecture guide](docs/architecture.md) for ownership, contracts, security boundaries, and planned integration points. This package follows Orbit's plugin-first design: contracts stay provider-neutral, optional implementations remain replaceable, and provider credentials are never embedded in source or examples.
+See [the architecture guide](docs/architecture.md) for the deferred scope and intended ownership boundary.
 
 ## Status
 
-This repository is in pre-alpha development. The README and architecture guide define the intended boundary; they do not claim that every listed capability is implemented. Release notes and tests identify the behavior that is available in each version.
+This repository is pre-alpha and is not currently published to PyPI. It has no public evaluation API. Do not add it as a runtime dependency until a supported implementation is available.
 
 ## Installation
 
@@ -20,7 +20,7 @@ The package is not currently published to PyPI and targets Python 3.11 through 3
 workspace root, install the local projects in editable mode:
 
 ```bash
-python -m pip install -e ./orbit-ai -e ./orbit-ai-evaluation
+python -m pip install -e './orbit-ai-evaluation[dev]'
 ```
 
 ## Development
