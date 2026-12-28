@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "orbit-ai-evaluation"
 version = "0.1.0a1"
-description = "Evaluation and testing utilities for AI models and applications."
+description = "Experimental Orbit AI Evaluation package; implementation is deferred."
 readme = "README.md"
 requires-python = ">=3.11,<3.15"
 license = "Apache-2.0"
@@ -19,11 +19,6 @@ classifiers = [
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
 ]
-dependencies = [
-  "pydantic>=2.9,<3",
-  "orbit-ai>=0.1.0a1,<0.2",
-]
-
 [project.urls]
 Source = "https://github.com/orbit-projects/orbit-ai-evaluation"
 Issues = "https://github.com/orbit-projects/orbit-ai-evaluation/issues"

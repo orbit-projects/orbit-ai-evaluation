@@ -21,3 +21,5 @@ All notable changes to `orbit-ai-evaluation` are documented here.
   dependencies.
 - Upgrade setuptools before the Python 3.11 dependency audit to avoid the runner's vulnerable
   preinstalled version.
+- State that evaluation APIs are deferred, describe the version-only package accurately, and
+  remove unused runtime dependencies and CI checkouts.

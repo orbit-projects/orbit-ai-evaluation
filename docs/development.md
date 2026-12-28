@@ -1,19 +1,18 @@
 # Development guide
 
-This repository is pre-alpha. Its README and architecture guide describe intended evaluation and
-testing capabilities; they do not establish that dataset formats, scorers, regression workflows,
-or benchmark runners are implemented. Check the source, tests, and changelog before describing
-available behavior.
+This repository is pre-alpha and currently exports only `__version__`. No evaluation API or
+runtime capability is implemented. Keep proposed functionality out of public claims until its
+implementation, tests, and release notes are present.
 
 ## Environment and checks
 
-Use Python 3.11 through 3.14. From the Orbit workspace root, install the sibling AI contracts and
-this package's development tools:
+Use Python 3.11 through 3.14. From the Orbit workspace root, install this package's development
+tools:
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install 'setuptools>=84.1,<85'
-python -m pip install -e ./orbit-ai -e './orbit-ai-evaluation[dev]'
+python -m pip install -e './orbit-ai-evaluation[dev]'
 ```
 
 Run the same checks as CI from `orbit-ai-evaluation`:
