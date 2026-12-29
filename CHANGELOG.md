@@ -6,6 +6,7 @@ All notable changes to `orbit-ai-evaluation` are documented here.
 
 ### Changed
 
+- Remove workspace-specific development install commands and current registry-status claims.
 - Point package metadata source, issue, and documentation links to the Orbit Projects repository.
 
 ### Added

@@ -12,15 +12,16 @@ See [the architecture guide](docs/architecture.md) for the deferred scope and in
 
 ## Status
 
-This repository is pre-alpha and is not currently published to PyPI. It has no public evaluation API. Do not add it as a runtime dependency until a supported implementation is available.
+This repository is pre-alpha and has no public evaluation API. Do not add it as a runtime
+dependency until a supported implementation is available.
 
 ## Installation
 
-The package is not currently published to PyPI and targets Python 3.11 through 3.14. From the Orbit
-workspace root, install the local projects in editable mode:
+The development environment supports Python 3.11 through 3.14. Install the development extra from
+this repository when changing its metadata or documentation:
 
 ```bash
-python -m pip install -e './orbit-ai-evaluation[dev]'
+python -m pip install -e '.[dev]'
 ```
 
 ## Development
