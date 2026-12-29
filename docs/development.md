@@ -46,7 +46,6 @@ installs and audits installed non-editable dependencies.
 
 ## Release readiness
 
-The project has not been published to PyPI. Before a release, verify documented functionality
-against implementation, run the full Python matrix, build and inspect wheel and source archive
-contents, and review dependency and data-handling boundaries. Do not advertise PyPI installation
-until a published artifact is verified there.
+Before a release, verify documented functionality against implementation, run the full Python
+matrix, build and inspect wheel and source archive contents, and review dependency and data-handling
+boundaries.
