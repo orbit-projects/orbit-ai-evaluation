@@ -6,13 +6,12 @@ implementation, tests, and release notes are present.
 
 ## Environment and checks
 
-Use Python 3.11 through 3.14. From the Orbit workspace root, install this package's development
-tools:
+Use Python 3.11 through 3.14. From this repository, install the development tools:
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install 'setuptools>=84.1,<85'
-python -m pip install -e './orbit-ai-evaluation[dev]'
+python -m pip install -e '.[dev]'
 ```
 
 Run the same checks as CI from `orbit-ai-evaluation`:
@@ -26,8 +25,8 @@ python -m build
 pip-audit --skip-editable --progress-spinner off
 ```
 
-CI runs these checks on Python 3.11, 3.12, 3.13, and 3.14. Dependency auditing excludes editable
-workspace packages and audits installed non-editable dependencies.
+CI runs these checks on Python 3.11, 3.12, 3.13, and 3.14. Dependency auditing skips editable
+installs and audits installed non-editable dependencies.
 
 ## Evaluation and data handling
 
